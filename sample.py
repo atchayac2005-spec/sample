@@ -1,1 +1,1 @@
-print("wlcome github....")
+print("wlcome github...")
